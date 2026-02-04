@@ -1,3 +1,4 @@
+
 # 🎫 Event Booking System
 
 A complete MERN (MongoDB, Express.js, React, Node.js) stack Event Booking System similar to Eventbrite/Ticketmaster. This platform allows users to discover events, book tickets, and manage their bookings while providing admins with a comprehensive dashboard to manage events, bookings, and users.
@@ -440,4 +441,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
  Event Booking System
-# Event-mang.-App
